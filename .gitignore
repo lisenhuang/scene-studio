@@ -1,0 +1,4 @@
+.DS_Store
+Viewer/node_modules/
+__pycache__/
+*.pyc

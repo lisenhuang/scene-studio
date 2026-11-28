@@ -1,0 +1,16 @@
+{
+  "name": "scene-studio-viewer",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild viewer-source.js --bundle --minify --legal-comments=eof --outfile=viewer.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@mkkellogg/gaussian-splats-3d": "0.4.7",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "private": true
+}
